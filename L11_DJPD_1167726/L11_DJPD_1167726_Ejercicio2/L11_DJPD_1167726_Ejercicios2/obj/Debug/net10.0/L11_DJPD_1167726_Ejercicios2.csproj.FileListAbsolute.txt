@@ -1,0 +1,14 @@
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\bin\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.exe
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\bin\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.deps.json
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\bin\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.runtimeconfig.json
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\bin\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.dll
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\bin\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.pdb
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.AssemblyInfoInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.AssemblyInfo.cs
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.csproj.CoreCompileInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.dll
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\refint\L11_DJPD_1167726_Ejercicios2.dll
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.pdb
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\L11_DJPD_1167726_Ejercicios2.genruntimeconfig.cache
+C:\Users\Lucrecia De Palacios\source\repos\L11_DJPD_1167726_Ejercicios2\L11_DJPD_1167726_Ejercicios2\obj\Debug\net10.0\ref\L11_DJPD_1167726_Ejercicios2.dll

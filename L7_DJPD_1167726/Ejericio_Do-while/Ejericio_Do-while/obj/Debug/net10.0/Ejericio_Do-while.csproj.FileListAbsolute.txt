@@ -1,0 +1,14 @@
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\bin\Debug\net10.0\Ejericio_Do-while.exe
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\bin\Debug\net10.0\Ejericio_Do-while.deps.json
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\bin\Debug\net10.0\Ejericio_Do-while.runtimeconfig.json
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\bin\Debug\net10.0\Ejericio_Do-while.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\bin\Debug\net10.0\Ejericio_Do-while.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.AssemblyInfoInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.AssemblyInfo.cs
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.csproj.CoreCompileInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\refint\Ejericio_Do-while.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\Ejericio_Do-while.genruntimeconfig.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejericio_Do-while\Ejericio_Do-while\obj\Debug\net10.0\ref\Ejericio_Do-while.dll

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\L7_DJPD_1167726\\Ciclo anindado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B96824B-CE7B-68B2-EA47-F84361B57BB6}|Ciclo anindado\\Ciclo anindado.csproj|c:\\users\\lucrecia de palacios\\source\\repos\\l7_djpd_1167726\\ciclo anindado\\ciclo anindado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B96824B-CE7B-68B2-EA47-F84361B57BB6}|Ciclo anindado\\Ciclo anindado.csproj|solutionrelative:ciclo anindado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\L7_DJPD_1167726\\Ciclo anindado\\Ciclo anindado\\Program.cs",
+              "RelativeDocumentMoniker": "Ciclo anindado\\Program.cs",
+              "ToolTip": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\L7_DJPD_1167726\\Ciclo anindado\\Ciclo anindado\\Program.cs",
+              "RelativeToolTip": "Ciclo anindado\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T22:35:08.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

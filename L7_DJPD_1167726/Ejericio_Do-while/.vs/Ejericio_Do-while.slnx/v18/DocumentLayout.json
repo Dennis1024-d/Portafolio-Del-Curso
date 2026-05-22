@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\Ejericio_Do-while\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6C764C-6E78-49F0-98B4-B267E66B4DB2}|Ejericio_Do-while\\Ejericio_Do-while.csproj|c:\\users\\lucrecia de palacios\\source\\repos\\ejericio_do-while\\ejericio_do-while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6C764C-6E78-49F0-98B4-B267E66B4DB2}|Ejericio_Do-while\\Ejericio_Do-while.csproj|solutionrelative:ejericio_do-while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\Ejericio_Do-while\\Ejericio_Do-while\\Program.cs",
+              "RelativeDocumentMoniker": "Ejericio_Do-while\\Program.cs",
+              "ToolTip": "C:\\Users\\Lucrecia De Palacios\\source\\repos\\Ejericio_Do-while\\Ejericio_Do-while\\Program.cs",
+              "RelativeToolTip": "Ejericio_Do-while\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:45:19.811Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

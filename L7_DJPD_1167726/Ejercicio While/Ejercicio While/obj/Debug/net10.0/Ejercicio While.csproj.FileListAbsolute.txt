@@ -1,0 +1,14 @@
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\bin\Debug\net10.0\Ejercicio While.exe
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\bin\Debug\net10.0\Ejercicio While.deps.json
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\bin\Debug\net10.0\Ejercicio While.runtimeconfig.json
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\bin\Debug\net10.0\Ejercicio While.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\bin\Debug\net10.0\Ejercicio While.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.AssemblyInfoInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.AssemblyInfo.cs
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.csproj.CoreCompileInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\refint\Ejercicio While.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\Ejercicio While.genruntimeconfig.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ejercicio While\Ejercicio While\obj\Debug\net10.0\ref\Ejercicio While.dll

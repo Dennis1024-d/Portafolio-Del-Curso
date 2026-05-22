@@ -1,0 +1,14 @@
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\bin\Debug\net10.0\Ciclo anindado.exe
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\bin\Debug\net10.0\Ciclo anindado.deps.json
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\bin\Debug\net10.0\Ciclo anindado.runtimeconfig.json
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\bin\Debug\net10.0\Ciclo anindado.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\bin\Debug\net10.0\Ciclo anindado.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.AssemblyInfoInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.AssemblyInfo.cs
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.csproj.CoreCompileInputs.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\refint\Ciclo anindado.dll
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.pdb
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\Ciclo anindado.genruntimeconfig.cache
+C:\Users\Lucrecia De Palacios\source\repos\Ciclo anindado\Ciclo anindado\obj\Debug\net10.0\ref\Ciclo anindado.dll
